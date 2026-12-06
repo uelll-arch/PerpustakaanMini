@@ -146,6 +146,6 @@ Pilih menu dengan mengetik angkanya. Ketik `0` di menu utama untuk keluar.
 
 <div align="center">
 
-Dibuat oleh **[isi namamu]** untuk mata kuliah Struktur Data
+Dibuat oleh **Jonathan Immanuel** untuk project UAS mata kuliah Struktur Data
 
 </div>
