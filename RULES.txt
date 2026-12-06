@@ -1,2 +1,0 @@
-Pokoknya project struktur data yang terbaru sesuai urutan nomor di blkngnnya
-Kalau Pengumpulan file final ke gcr: "projectUASfiks"
